@@ -21,8 +21,6 @@ Sou um **desenvolvedor orientado a problemas**: gosto de entender o que está da
 
 - 🔐 **[SecScan](https://github.com/LucasRodrigues210598/secscan):** encontra falhas de segurança em código e sites e explica em português como corrigir
 - 📍 **[Prospecta](https://github.com/LucasRodrigues210598/Prospecta):** aplicativo Android que acha clientes no Google Maps e controla retornos e vendas
-- 🍕 **[Cardápio digital](https://github.com/LucasRodrigues210598/Projeto-P-gina-de-Card-pio):** cardápio de pizzaria com carrinho e pedido pelo WhatsApp
-- ☁️ **[Clima Agora](https://github.com/LucasRodrigues210598/Projeto-Clima-):** previsão do tempo para qualquer cidade do mundo
 
 ---
 
@@ -129,8 +127,6 @@ Clique para abrir:
 | --- | --- | --- |
 | 🔐 **SecScan** | Encontra falhas de segurança e explica como corrigir | [Abrir](https://github.com/LucasRodrigues210598/secscan) |
 | 📍 **Prospecta** | Acha clientes no Google Maps e controla retornos e vendas | [Abrir](https://github.com/LucasRodrigues210598/Prospecta) |
-| 🍕 **Cardápio digital** | Carrinho e pedido pelo WhatsApp | [Abrir](https://github.com/LucasRodrigues210598/Projeto-P-gina-de-Card-pio) |
-| ☁️ **Clima Agora** | Previsão do tempo para qualquer cidade | [Abrir](https://github.com/LucasRodrigues210598/Projeto-Clima-) |
 
 </details>
 
