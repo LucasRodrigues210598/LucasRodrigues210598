@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 236" width="840" height="236" role="img" aria-labelledby="t d">
+<title id="t">Linguagens nos projetos públicos</title><desc id="d">Python 58,5%, HTML 22,7%, JavaScript 12,6%, CSS 5,8%, Batchfile 0,4%</desc>
+<style>
+text{font-family:ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace;fill:#d5dee8}
+.s{fill:#94a3b5}.a{fill:#ffb454}
+@keyframes cresce{from{transform:scaleX(0)}}.l{transform-origin:190px 0;animation:cresce 1s cubic-bezier(.2,.8,.2,1) backwards}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.f{opacity:0}}
+</style>
+<rect x=".5" y=".5" width="839" height="235" rx="10" fill="#0f1620" stroke="#2a3644"/>
+<text x="38" y="44" font-size="16">Python</text><rect x="190" y="31" width="520" height="14" rx="4" fill="#1b2430"/><rect class="l" x="190" y="31" width="520.0" height="14" rx="4" fill="#5b9bd5" style="animation-delay:0.00s"/><text x="802" y="44" font-size="16" text-anchor="end">58,5%</text>
+<text x="38" y="84" font-size="16">HTML</text><rect x="190" y="71" width="520" height="14" rx="4" fill="#1b2430"/><rect class="l" x="190" y="71" width="202.0" height="14" rx="4" fill="#f0744a" style="animation-delay:0.15s"/><text x="802" y="84" font-size="16" text-anchor="end">22,7%</text>
+<text x="38" y="124" font-size="16">JavaScript</text><rect x="190" y="111" width="520" height="14" rx="4" fill="#1b2430"/><rect class="l" x="190" y="111" width="111.7" height="14" rx="4" fill="#f2d94e" style="animation-delay:0.30s"/><text x="802" y="124" font-size="16" text-anchor="end">12,6%</text>
+<text x="38" y="164" font-size="16">CSS</text><rect x="190" y="151" width="520" height="14" rx="4" fill="#1b2430"/><rect class="l" x="190" y="151" width="51.7" height="14" rx="4" fill="#a277e8" style="animation-delay:0.45s"/><text x="802" y="164" font-size="16" text-anchor="end">5,8%</text>
+<text x="38" y="204" font-size="16">Batchfile</text><rect x="190" y="191" width="520" height="14" rx="4" fill="#1b2430"/><rect class="l" x="190" y="191" width="4.0" height="14" rx="4" fill="#94a3b5" style="animation-delay:0.60s"/><text x="802" y="204" font-size="16" text-anchor="end">0,4%</text>
+</svg>
