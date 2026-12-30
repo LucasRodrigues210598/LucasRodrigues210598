@@ -127,7 +127,7 @@ Recursos:
 
 ## 📫 Contato
 
-📧 Email: Lucasrodrigues21059@gmail.com  
+📧 Email: lucasrodrigues210598@gmail.com  
 
 💼 LinkedIn:
 https://linkedin.com/in/lucas-souza-rodrigues-34b066233
