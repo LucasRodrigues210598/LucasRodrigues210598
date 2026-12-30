@@ -20,7 +20,7 @@ Sou um **desenvolvedor orientado a problemas**: gosto de entender o que está da
 ### ✅ O que já criei
 
 - 🔐 **[SecScan](https://github.com/LucasRodrigues210598/secscan):** encontra falhas de segurança em código e sites e explica em português como corrigir
-- 📍 **[Google Maps Scraper API](https://github.com/LucasRodrigues210598/Prospecta):** busca empresas, endereços e telefones no Google Maps
+- 📍 **[Prospecta](https://github.com/LucasRodrigues210598/Prospecta):** aplicativo Android que acha clientes no Google Maps e controla retornos e vendas
 - 🍕 **[Cardápio digital](https://github.com/LucasRodrigues210598/Projeto-P-gina-de-Card-pio):** cardápio de pizzaria com carrinho e pedido pelo WhatsApp
 - ☁️ **[Clima Agora](https://github.com/LucasRodrigues210598/Projeto-Clima-):** previsão do tempo para qualquer cidade do mundo
 
@@ -91,18 +91,19 @@ Portal que está reunindo em um só login os sistemas internos da empresa.
 
 ---
 
-### 📍 [Google Maps Scraper API](https://github.com/LucasRodrigues210598/Prospecta)
+### 📍 [Prospecta](https://github.com/LucasRodrigues210598/Prospecta)
 
-API desenvolvida em Python utilizando Playwright para automatizar a coleta de empresas no Google Maps.
+CRM para vendedor externo, em aplicativo Android, que encontra empresas no Google Maps e acompanha cada uma até a venda.
 
-Recursos:
+<a href="https://github.com/LucasRodrigues210598/Prospecta"><img src="https://raw.githubusercontent.com/LucasRodrigues210598/Prospecta/main/docs/demo.gif" width="260" alt="O Prospecta em uso: busca de clientes, retorno agendado e registro da venda"></a>
 
-- Busca por cidade ou segmento
-- Nome
-- Categoria
-- Endereço
-- Telefone
-- Link do Google Maps
+- Busca de clientes por segmento e cidade, com endereço e telefone
+- Contato pelo WhatsApp ou ligação com um toque
+- Retorno agendado com aviso no celular
+- Registro de vendas, com o que entrou e o que falta receber
+- Dados salvos somente no celular
+
+**Stack:** JavaScript, lit-html, Capacitor, Java, Python, FastAPI e Playwright
 
 ---
 
@@ -127,7 +128,7 @@ Clique para abrir:
 | Projeto | O que faz | Código |
 | --- | --- | --- |
 | 🔐 **SecScan** | Encontra falhas de segurança e explica como corrigir | [Abrir](https://github.com/LucasRodrigues210598/secscan) |
-| 📍 **Google Maps Scraper API** | Busca empresas, endereços e telefones | [Abrir](https://github.com/LucasRodrigues210598/Prospecta) |
+| 📍 **Prospecta** | Acha clientes no Google Maps e controla retornos e vendas | [Abrir](https://github.com/LucasRodrigues210598/Prospecta) |
 | 🍕 **Cardápio digital** | Carrinho e pedido pelo WhatsApp | [Abrir](https://github.com/LucasRodrigues210598/Projeto-P-gina-de-Card-pio) |
 | ☁️ **Clima Agora** | Previsão do tempo para qualquer cidade | [Abrir](https://github.com/LucasRodrigues210598/Projeto-Clima-) |
 
