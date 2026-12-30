@@ -8,17 +8,20 @@ Desenvolvedor orientado a problemas • Full Stack • Segurança de Aplicaçõe
 
 ## 🚀 Sobre mim
 
-Sou um **desenvolvedor orientado a problemas**: começo entendendo o que atrapalha as pessoas e só depois escolho a tecnologia.
+### Me traga um problema chato. Eu gosto de transformar isso em sistema.
 
-Alguns problemas em que trabalho:
+🔐 **Relatório de segurança que ninguém entende?**
+Criei o [SecScan](https://github.com/LucasRodrigues210598/secscan). Ele encontra as falhas, e o Isaac, o robô do sistema, explica por onde começar.
 
-- **Relatórios de segurança difíceis de entender** → o [SecScan](https://github.com/LucasRodrigues210598/secscan) encontra falhas em código e sites e explica em português como corrigir.
-- **Achar o produto certo para a borracharia** → o Ponto do Borracheiro tem busca por medida de pneu, Pix e aplicativo Android.
-- **Sistemas internos espalhados** → um portal que está reunindo tudo em um só login para uma importadora.
+🛞 **Borracharia procurando produto pela medida do pneu?**
+Estou construindo o Ponto do Borracheiro, da busca ao Pix, no site e no Android.
 
-Desenvolvo aplicações web, APIs e automações, e uso ferramentas de IA para acelerar entregas e validar soluções.
+🏢 **Um login para cada sistema da empresa?**
+Estou juntando tudo em um portal só.
 
-Estou em constante evolução, buscando aprimorar meus conhecimentos em desenvolvimento Full Stack, arquitetura de software e Inteligência Artificial.
+Gosto de cuidar do caminho inteiro: entender a dor, desenhar a solução, programar e testar. Uso IA para ir mais rápido, sem abrir mão de entender o que estou entregando.
+
+**Tem algo no seu dia a dia que dá mais trabalho do que deveria? Me conta. 👇**
 
 ---
 
