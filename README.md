@@ -1,16 +1,22 @@
 <h1 align="center">Olá, eu sou Lucas Rodrigues 👋</h1>
 
 <h3 align="center">
-Fundador da Corrige.IA • Desenvolvedor Full Stack • Criador de soluções com Inteligência Artificial
+Desenvolvedor orientado a problemas • Full Stack • Segurança de Aplicações
 </h3>
 
 ---
 
 ## 🚀 Sobre mim
 
-Sou fundador da **Corrige.IA**, uma plataforma SaaS que utiliza Inteligência Artificial para automatizar a correção de provas e avaliações.
+Sou um **desenvolvedor orientado a problemas**: começo entendendo o que atrapalha as pessoas e só depois escolho a tecnologia.
 
-Atualmente desenvolvo aplicações web, APIs e automações, transformando ideias em produtos reais. Utilizo ferramentas de IA como parte do meu processo de desenvolvimento para acelerar entregas, validar soluções e construir aplicações modernas.
+Alguns problemas em que trabalho:
+
+- **Relatórios de segurança difíceis de entender** → o [SecScan](https://github.com/LucasRodrigues210598/secscan) encontra falhas em código e sites e explica em português como corrigir.
+- **Achar o produto certo para a borracharia** → o Ponto do Borracheiro tem busca por medida de pneu, Pix e aplicativo Android.
+- **Sistemas internos espalhados** → um portal que está reunindo tudo em um só login para uma importadora.
+
+Desenvolvo aplicações web, APIs e automações, e uso ferramentas de IA para acelerar entregas e validar soluções.
 
 Estou em constante evolução, buscando aprimorar meus conhecimentos em desenvolvimento Full Stack, arquitetura de software e Inteligência Artificial.
 
@@ -18,7 +24,7 @@ Estou em constante evolução, buscando aprimorar meus conhecimentos em desenvol
 
 ## 💼 Atualmente
 
-- 🚀 Fundador da **Corrige.IA**
+- 🔐 Desenvolvendo o **SecScan**, ferramenta de segurança de código aberto
 - 🤖 Desenvolvendo soluções com Inteligência Artificial
 - 🛞 Desenvolvendo o **Ponto do Borracheiro**, loja virtual com aplicativo Android
 - 🏢 Criando sistemas internos para uma importadora: portal unificado, estoque e atendimento
@@ -56,18 +62,17 @@ Estou em constante evolução, buscando aprimorar meus conhecimentos em desenvol
 
 ## 🚀 Projetos em Destaque
 
-### 🤖 Corrige.IA
+### 🔐 [SecScan](https://github.com/LucasRodrigues210598/secscan)
 
-Plataforma para professores corrigirem provas e redações com IA. O professor revisa tudo antes de publicar.
+Ferramenta que encontra falhas de segurança em código e sites, explica cada uma em português e mostra como corrigir.
 
-- Leitura de provas em foto, PDF ou DOCX
-- Nota sugerida e feedback editável por questão
-- Envio de várias provas de uma vez
-- Link de resultado individual para cada aluno
-- Plano Escola com painel da coordenação
-- Assinaturas e créditos via Mercado Pago
+- Falhas no código e bibliotecas com problemas conhecidos
+- Senhas esquecidas no histórico do Git
+- Regras abertas no Firebase e no Supabase
+- Verificação das proteções do site
+- Avisa quando um teste não pôde ser feito
 
-**Stack:** React, TypeScript, TanStack, Tailwind CSS e Supabase
+**Stack:** Python, FastAPI, Semgrep, Nuclei e SQLite
 
 ---
 
@@ -90,14 +95,6 @@ Loja virtual de produtos para borracharia, com versão web e aplicativo Android.
 Portal que está reunindo em um só login os sistemas internos da empresa.
 
 **Stack:** React, TypeScript, Tailwind CSS, Supabase e Docker
-
----
-
-### 🔐 SecScan MVP
-
-Ferramenta que procura vulnerabilidades em código, explica cada uma em português e sugere a correção, com backup antes de alterar.
-
-**Stack:** Python, FastAPI, Semgrep e SQLite
 
 ---
 
