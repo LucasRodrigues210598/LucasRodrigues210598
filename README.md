@@ -109,12 +109,29 @@ Recursos:
 ## 📈 GitHub Stats
 
 <p align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=LucasRodrigues210598&show_icons=true&theme=tokyonight"/>
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LucasRodrigues210598&layout=compact&theme=tokyonight"/>
-
+  <a href="https://github.com/LucasRodrigues210598?tab=repositories"><img width="100%" src="assets/painel.svg" alt="Painel animado com minhas contribuições no GitHub"/></a>
 </p>
+
+Clique para abrir:
+
+<details>
+<summary><b>📊 Linguagens que mais uso</b></summary>
+<br>
+<img width="100%" src="assets/linguagens.svg" alt="Linguagens nos meus projetos públicos"/>
+</details>
+
+<details>
+<summary><b>🗂️ Explorar meus projetos</b></summary>
+<br>
+
+| Projeto | O que faz | Código |
+| --- | --- | --- |
+| 🔐 **SecScan** | Encontra falhas de segurança e explica como corrigir | [Abrir](https://github.com/LucasRodrigues210598/secscan) |
+| 📍 **Google Maps Scraper API** | Busca empresas, endereços e telefones | [Abrir](https://github.com/LucasRodrigues210598/Prospecta) |
+| 🍕 **Cardápio digital** | Carrinho e pedido pelo WhatsApp | [Abrir](https://github.com/LucasRodrigues210598/Projeto-P-gina-de-Card-pio) |
+| ☁️ **Clima Agora** | Previsão do tempo para qualquer cidade | [Abrir](https://github.com/LucasRodrigues210598/Projeto-Clima-) |
+
+</details>
 
 ---
 
