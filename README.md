@@ -8,31 +8,21 @@ Desenvolvedor orientado a problemas • Full Stack • Segurança de Aplicaçõe
 
 ## 🚀 Sobre mim
 
-### Me traga um problema chato. Eu gosto de transformar isso em sistema.
+Sou o Lucas, desenvolvedor Full Stack de Maringá, no Paraná, formado em Análise e Desenvolvimento de Sistemas.
 
-🔐 **Relatório de segurança que ninguém entende?**
-Criei o [SecScan](https://github.com/LucasRodrigues210598/secscan). Ele encontra as falhas, e o Isaac, o robô do sistema, explica por onde começar.
+Sou um **desenvolvedor orientado a problemas**: gosto de entender o que está dando trabalho para as pessoas e criar um sistema que resolva. Hoje crio sites, aplicativos, APIs e automações, uso IA no meu processo de desenvolvimento e venho me aprofundando em segurança de aplicações.
 
-🛞 **Borracharia procurando produto pela medida do pneu?**
-Estou construindo o Ponto do Borracheiro, da busca ao Pix, no site e no Android.
+### 🛠️ O que estou criando
 
-🏢 **Um login para cada sistema da empresa?**
-Estou juntando tudo em um portal só.
+- 🛞 **Ponto do Borracheiro:** loja virtual de produtos para borracharia, com site e aplicativo Android
+- 🏢 **Portal interno para uma importadora:** reúne em um só login os sistemas da empresa, como estoque e atendimento
 
-Gosto de cuidar do caminho inteiro: entender a dor, desenhar a solução, programar e testar. Uso IA para ir mais rápido, sem abrir mão de entender o que estou entregando.
+### ✅ O que já criei
 
-**Tem algo no seu dia a dia que dá mais trabalho do que deveria? Me conta. 👇**
-
----
-
-## 💼 Atualmente
-
-- 🔐 Desenvolvendo o **SecScan**, ferramenta de segurança de código aberto
-- 🤖 Desenvolvendo soluções com Inteligência Artificial
-- 🛞 Desenvolvendo o **Ponto do Borracheiro**, loja virtual com aplicativo Android
-- 🏢 Criando sistemas internos para uma importadora: portal unificado, estoque e atendimento
-- 🌎 Sempre aprendendo novas tecnologias
-- 📚 Formado em Análise e Desenvolvimento de Sistemas
+- 🔐 **[SecScan](https://github.com/LucasRodrigues210598/secscan):** encontra falhas de segurança em código e sites e explica em português como corrigir
+- 📍 **[Google Maps Scraper API](https://github.com/LucasRodrigues210598/Prospecta):** busca empresas, endereços e telefones no Google Maps
+- 🍕 **[Cardápio digital](https://github.com/LucasRodrigues210598/Projeto-P-gina-de-Card-pio):** cardápio de pizzaria com carrinho e pedido pelo WhatsApp
+- ☁️ **[Clima Agora](https://github.com/LucasRodrigues210598/Projeto-Clima-):** previsão do tempo para qualquer cidade do mundo
 
 ---
 
